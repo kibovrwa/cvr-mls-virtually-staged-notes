@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kibovrwa.github.io/cvr-mls-virtually-staged-notes/sitemap.xml
